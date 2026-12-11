@@ -22,6 +22,17 @@
 
 </div>
 
+### 🤖 Vibe Coder
+
+<div align="center">
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge)
+![Hermes](https://img.shields.io/badge/Hermes-F5A623?style=for-the-badge)
+![OpenCode](https://img.shields.io/badge/OpenCode-111111?style=for-the-badge)
+
+</div>
+
 ### 📊 GitHub Stats
 
 <div align="center">
