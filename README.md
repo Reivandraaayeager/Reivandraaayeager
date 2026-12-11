@@ -2,13 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Reivandra%20Yeager&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B80F9&center=true&vCenter=true&width=500&lines=Lua+%26+Luau+Developer;Discord+Bot+Developer;Learning+Android+APK" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B80F9&center=true&vCenter=true&width=500&lines=IT+Graduate;Website+Developer;Lua+%26+Luau+Developer;Discord+Bot+Developer" />
 
 </div>
 
 ### 👨‍💻 About Me
 
-- 🔭 Working on **Discord bots** & **APK mods**
+- 🎓 **IT Graduate**
+- 🌐 **Website Developer**
+- 🔭 Working on **websites**, **Discord bots** & **APK mods**
 - 🌱 Learning **Android development**, **Lua** & **Luau**
 - 🤝 Open to collaborate
 
@@ -16,7 +18,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=lua,java,py,js,discordjs,androidstudio,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,vercel,lua,java,py,discordjs,androidstudio,git,github,vscode" />
 
 </div>
 
